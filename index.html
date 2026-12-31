@@ -267,7 +267,7 @@ output:empty{display:none}
  }
  function measure(){H=cover.offsetHeight;cx=home.offsetLeft+home.offsetWidth*.432;cy=home.offsetTop+home.offsetHeight*.28;draw()}
  function mode(){flat=reduced||short.matches;motion.hidden=short.matches;body.classList.toggle('still',flat);motion.setAttribute('aria-pressed',String(!reduced));motion.title=tr(reduced?'enable':'reduce');motion.setAttribute('aria-label',tr('motion'));guide.inert=cover.inert=false;cover.classList.remove('faded');guide.style.clipPath='';measure()}
- function choose(id){if(id==='auto')return;guide.dataset.route=id;$('#route').textContent=tr(id);all('[data-switch]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.switch===id)));all('.copy').forEach(el=>el.hidden=el.id!==id)}
+ function choose(id){if(id==='auto')return;guide.dataset.route=id;$('#route').textContent=tr(id);all('[data-switch]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.switch===id)));all('.copy').forEach(el=>el.hidden=el.id!==id+'-guide')}
  function stop(){cancelAnimationFrame(ride);goal=null}
  function travel(toGuide){stop();const start=scrollY,target=toGuide?H:0,dest=toGuide?$('[data-switch][aria-pressed=true]'):$('[data-go="'+guide.dataset.route+'"]');goal=target;const from=performance.now();
  function step(now){if(goal===null)return;const f=flat?1:clamp((now-from)/950);scrollTo(0,start+(target-start)*smooth(f));if(f<1){ride=requestAnimationFrame(step)}else{draw();dest.focus({preventScroll:true});goal=null}}
