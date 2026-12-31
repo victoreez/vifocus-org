@@ -87,6 +87,7 @@ dialog ul{padding-left:1.1em;margin:18px 0 0}
 dialog li+li{margin-top:12px}
 dialog label{font-size:15px;font-weight:550;display:block;margin:16px 0}
 select{width:100%;display:block;margin-top:7px;border-radius:5px;border:1px solid #75838a;background:transparent;color:var(--ink);font:400 16px Arial;padding:12px;min-height:47px}
+#buyer-form select,#buyer-form option{color-scheme:light;background-color:var(--paper);color:var(--ink)}
 select:focus-visible{outline:3px solid #ec6a32}
 output{display:block;line-height:1.45;font-size:16px;margin-top:19px;border-top:1px solid var(--line);padding-top:15px}
 output:empty{display:none}
@@ -312,10 +313,10 @@ output:empty{display:none}
 <h2>Buyer profile / Perfil de compra</h2>
 <p>No active deals · 0 properties listed · criteria intake open</p>
 <form id="buyer-form">
-<label>Strategy / Estrategia <select id="b-strategy"><option value="hold">Hold / Mantener</option><option value="flip">Flip</option><option value="s8">Section 8</option></select></label><br>
+<label>Strategy / Estrategia <select id="b-strategy"><option value="hold">Hold / Mantener</option><option value="flip">Flip</option><option value="section8">Section 8</option></select></label><br>
 <label>Area / Zona <input id="b-area"></label><br>
 <label>Price ceiling / Techo <input id="b-ceiling"></label><br>
-<label>Proof of funds / Prueba de fondos <select id="b-pof"><option value="">Select / Elige</option><option value="yes">Available / Disponible</option><option value="no">Not yet / Todavía no</option></select></label><br>
+<label>Proof of funds / Prueba de fondos <select id="b-pof"><option value="">Select / Elige</option><option value="yes">Available / Disponible</option><option value="not-yet">Not yet / Todavía no</option></select></label><br>
 <label>Name / Nombre <input id="b-name" required></label><br>
 <label>Phone / Teléfono <input id="b-contact" required></label><br>
 <label>Email <input id="b-email" type="email" required></label><br>
